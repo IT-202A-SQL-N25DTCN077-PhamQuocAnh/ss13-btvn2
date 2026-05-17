@@ -1,0 +1,3 @@
+# Giai thich code
+- Để kiểm tra xem một lịch khám trong quá khứ đã hoàn thành hay chưa, bạn phải dùng đối tượng OLD Vì OLD chỉ giá trị khi chưa được cập nhật nên nếu giá trị OLD là completed thì sẽ báo lỗi vì chương trình không cho cập nhật lịch khám đã complete 
+- Nếu sử dụng NEW trong trường hợp này ví dụ cập nhật status là completed thì hệ thống sẽ hiểu là nếu giá trị mới được cập nhật thì sẽ bảo lỗi, do đó khi cập nhật giá trị là complete thì chương trình sẽ luôn báo lỗi
